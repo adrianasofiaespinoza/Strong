@@ -83,7 +83,7 @@
             </a>
         </nav>
 
-        <button id="mobile-menu-btn" class="md:hidden text-on-surface p-2 focus:outline-none" aria-label="Abrir menú" aria-expanded="false">
+        <button id="mobile-menu-btn" type="button" class="md:hidden text-on-surface p-2 focus:outline-none" aria-label="Abrir menú" aria-expanded="false">
             <span class="material-symbols-outlined text-3xl" aria-hidden="true">menu</span>
         </button>
     </header>
@@ -91,7 +91,7 @@
 
         <!-- Mobile Menu -->
     <div id="mobile-menu" class="fixed inset-0 bg-background z-40 hidden flex-col pt-24 px-6 pb-6 border-t border-surface-variant md:hidden" role="dialog" aria-modal="true" aria-label="Menú de navegación">
-        <nav class="flex flex-col gap-6 text-lg font-medium">
+        <nav class="flex flex-col gap-6 text-lg font-medium" aria-label="Navegación móvil">
             <a href="#inicio" class="mobile-link text-on-surface border-b border-surface-variant pb-4">Inicio</a>
             <a href="#nosotros" class="mobile-link text-on-surface border-b border-surface-variant pb-4">Nosotros</a>
             <a href="#servicios" class="mobile-link text-on-surface border-b border-surface-variant pb-4">Servicios</a>
@@ -183,6 +183,7 @@
         </h3>
         <p class="text-on-surface-variant text-lg leading-relaxed mt-4">
            Somos fisioterapeutas titulados con experiencia en atención domiciliaria. Creemos que la recuperación es más efectiva cuando el paciente se siente seguro y cómodo en su propio entorno
+        </p>
     </div>
 
     <!-- Therapist cards -->
