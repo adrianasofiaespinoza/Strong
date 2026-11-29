@@ -1,2 +1,30 @@
+# Files that wrangler must NOT publish to stronggait.com.
+# Only index.html, css/styles.css, js/, images/, _headers and sitemap.xml are part of the site.
+
+# Version control and dependencies
+.git
+.github
 node_modules
+
+# Source files used only by the build (build.js inlines/compiles them into index.html)
+index.template.html
+components
+css/tailwind-input.css
 images/originals
+
+# Project tooling and configuration
+build.js
+package.json
+package-lock.json
+wrangler.jsonc
+tailwind.config.js
+eslint.config.js
+.htmlvalidate.json
+.gitignore
+.assetsignore
+CNAME
+
+# Documentation and tests
+*.md
+docs
+tests
